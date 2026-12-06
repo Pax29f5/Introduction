@@ -1,18 +1,22 @@
-💤. 𝓦𝓪𝓲𝓽𝓲𝓷𝓰. 𝓣𝓸 . 𝓦𝓪𝓴𝓮. 𝓤𝓹  ۵
+𝑐𝑎𝑙𝑙 𝑚𝑒.. ╭
+FotorS/Paxtion/Env ⧽⧽ He/they . 
+
+╭••• 
+  -Sp/Sx 927 ┆ INFP ┆ 29/5 ♊
+  Eng/Viet/Chinese speaker
+                        •••╯
+Multifdom but Greek mythology, movies & games enjoyer! 
+(( might be larping pls dont killme)) 
 
 ⠀ׅㅤׄ𔓕ㅤ۪ 🕰️ ̫ ⠀⠀⠀⠀෭෭⠀ㅤׅㅤㅤׄ⠀⠀▬▭⠀ ㅤׁㅤ  ✦
-•𝒃𝒂𝒔𝒊𝒄 𝒊𝒏𝒇𝒐𝒔
-      ╭                    •••╮
-        𝑭𝒐𝒕𝒐𝒓𝑺 / 𝑱𝒂𝒅𝒆 / 𝑷𝒂𝒙𝒕𝒊𝒐𝒏 .  𝒽𝑒 / 𝓉𝒽𝑒𝓎 / 𝒶𝓃𝓎 
-﹍ 🄸 𝑁𝐹𝑃 ` 𝑠𝑥729 ┆ 𝓮𝓷𝓰 / 𝓿𝓲𝓮𝓽 / 𝓬𝓱𝓲𝓷𝓮𝓼𝓮 📖
-      ╰•••                     ╯
 
-       ＊┈┈┈┈＊┈┈┈┈＊┈┈┈┈
-•𝒃𝒐𝒖𝒏𝒅𝒂𝒓𝒊𝒆𝒔 . 👀    . ⧽⧽
-        - 𝑖'𝑚 𝑣𝑒𝑟𝑦 𝑖𝑛𝑠𝑒𝑐𝑢𝑟𝑒 𝑜𝑓 𝑚𝑦𝑠𝑒𝑙𝑓, 𝑠𝑜 𝑑𝑜𝑛'𝑡 𝑒𝑥𝑝𝑒𝑐𝑡 𝑎𝑛𝑦 𝑠𝑒𝑙𝑓 𝑟𝑒𝑣𝑒𝑎𝑙𝑠. 
-        - 𝑟𝑎𝑐𝑖𝑠𝑡 ; ℎ𝑜𝑚𝑜𝑝ℎ𝑜𝑏𝑖𝑐 ; 𝑏𝑏 ; 𝑒𝑡𝑐.. 𝐷𝑛𝑖
-        - 𝑖𝑓 𝑦𝑜𝑢'𝑟𝑒 𝑢𝑛𝑑𝑒𝑟 𝟷𝟹 𝑝𝑙𝑒𝑎𝑠𝑒 𝑑𝑛𝑖𝑢𝑖𝑑
-        - 𝑑𝑜𝑛'𝑡 𝑣𝑒𝑛𝑡 𝑡𝑜 𝑚𝑒 𝑢𝑛𝑙𝑒𝑠𝑠 𝑖 𝑎𝑠𝑘𝑒𝑑 𝑠𝑜
-        - 𝑐𝑜𝑝𝑦𝑖𝑛𝑔 𝑚𝑦 𝑎𝑟𝑡𝑤𝑜𝑟𝑘𝑠 n 𝑐𝑟𝑒𝑎𝑡𝑖𝑜𝑛𝑠 𝑖𝑑𝑘
+and cold sweat holds me and shaking
+grips me all, greener than grass
+I am and dead—or almost
+   I seem to me.
+ 
+But all is to be dared, because even a person of poverty
+|| Sappho Fragment 31 ||
 
- 𝄞    𓏼  ◜ ͡       𓈒  ݁   ㅤׅ  𝄢᷼𝄚𝅦 ㅤׁ  
+
+pss pss fllw git to help Odysseus get back to Athens Quicker..
