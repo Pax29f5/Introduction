@@ -8,7 +8,7 @@
   Eng/Viet/Chinese speaker
                         •••╯
      
-    Multifdom but Greek mythology, momovies games enjoyer! 
+    Multifdom but Greek mythology,movies & games enjoyer! 
 
 (( mimighte larping pls dont killme)) 
 
