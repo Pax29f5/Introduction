@@ -25,6 +25,6 @@ I am and dead
  -But all is to be dared, because even a person of poverty
 
 
-    ||appho Fragment 31||
+    ||Sappho Fragment 31||
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Psst..;Fllw+Github+to+help+Odysseus+get+back+to+Athens+quicker..)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Psst..;Fllw+Github+to+help+Odysseus;get+back+to+Athens+quicker)](https://git.io/typing-svg)
